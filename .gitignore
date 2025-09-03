@@ -1,0 +1,6 @@
+# R project related files
+.Rproj.user
+.RData
+.Rhistory
+.Ruserdata
+EcoGenoTest.Rproj
